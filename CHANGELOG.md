@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.7.1](https://github.com/MaturityBuilder/gitlab-compliance/compare/v2.7.0...v2.7.1) (2026-12-16)
+
+
+### Dependencies
+
+* **deps:** bump semver from 3.1.0 to 3.1.3 ([#131](https://github.com/MaturityBuilder/gitlab-compliance/issues/131)) ([6972853](https://github.com/MaturityBuilder/gitlab-compliance/commit/69728534df167b2a4a6ee0477313755db0b208e1))
+* **deps:** bump soupsieve from 2.10 to 4.0 ([#127](https://github.com/MaturityBuilder/gitlab-compliance/issues/127)) ([071933a](https://github.com/MaturityBuilder/gitlab-compliance/commit/071933aaa816c96c392a248764f341b1e6415754))
+
 ## [2.7.0](https://github.com/MaturityBuilder/gitlab-compliance/compare/v2.6.0...v2.7.0) (2026-11-01)
 
 
